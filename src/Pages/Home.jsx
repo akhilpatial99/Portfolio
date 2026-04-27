@@ -54,7 +54,7 @@ function Home() {
 
             {/******************** Image*************/}
             <img
-              src="img.jpg"
+              src="/img.jpg"
               alt="Profile"
               className="relative w-72 h-72 object-cover rounded-full border-4 border-gray-800 shadow-2xl group-hover:scale-105 transition-all duration-500"
             />
