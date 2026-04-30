@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#0f0f0f] border-t border-gray-700 py-12 px-4">
+    <footer className="bg-[#0f0f0f] border-t border-gray-700 py-11 px-4">
       <div className="max-w-6xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
@@ -40,7 +40,7 @@ import { Link } from 'react-router-dom';
 
         <div className="border-t border-gray-700 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-gray-400 text-sm">© {currentYear} Your Portfolio. All rights reserved.</p>
+            <p className="text-gray-400 text-sm">© {currentYear} Your Portfolio.  rights reserved.</p>
             <div className="flex gap-6">
               <a href="#" className="text-gray-400 hover:text-blue-500 text-sm transition-all">Privacy Policy</a>
               <a href="#" className="text-gray-400 hover:text-blue-500 text-sm transition-all">Terms of Service</a>
