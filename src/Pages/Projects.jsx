@@ -1,5 +1,7 @@
 import { useState } from 'react';
 
+import theme from "./theme/Theme";
+
  function Projects() {
   const [projects] = useState([
     {
@@ -48,62 +50,62 @@ import { useState } from 'react';
   title: "Hospital Appointment Management System (Collage Project)",
   description: "Built a Hospital Appointment Management System to streamline patient appointment booking and doctor schedule management. Developed frontend using HTML, CSS, and JavaScript, and handled backend operations with PHP and MySQL database integration for secure data storage.",
   tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
-  image: "https://www.bookingpressplugin.com/wp-content/uploads/2023/12/Steps-to-Create-a-Patient-Appointment-Scheduling-System-Banner.webp",
-  link: "#",
-}
-   
-  ]);
-
-  return (
-    <section className="min-h-screen bg-[#0f0f0f] py-20 px-4">
-      <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16">
-          <h1 className="text-5xl font-bold text-white mb-4">
-            My <span className="text-blue-500">Projects</span>
-          </h1>
-          <p className="text-xl text-gray-400">Explore my recent work and contributions</p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project) => (
-            <div
+  image: "https://www.bookingpressplugin.com/wp-content/uploads/2023/12/Steps-to-Create-a-Patient-Appointment-Scheduling-System-Banner.webp", 
+  link: "#", 
+} 
+    
+  ]); 
+ 
+  return ( 
+    <section id="projects" className={`${theme.bgPage} min-h-screen py-20 px-4`}> 
+      <div className="max-w-6xl mx-auto"> 
+        <div className="text-center mb-16"> 
+          <h1 className={`text-5xl font-bold ${theme.textPrimary} mb-4`}> 
+            My <span className={theme.accentBlue}>Projects</span> 
+          </h1> 
+          <p className={`text-xl ${theme.textSecondary}`}>Explore my recent work and contributions</p> 
+        </div> 
+ 
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"> 
+          {projects.map((project) => ( 
+            <div 
               key={project.id}
-              className="group bg-[#1a1a1a] rounded-lg overflow-hidden border border-gray-700 hover:border-blue-500 transition-all hover:shadow-lg hover:shadow-blue-500/20"
-            >
-              <div className="relative overflow-hidden h-48">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <a
-                    href={project.link}
-                    className="px-6 py-2 bg-blue-500 text-white rounded-lg font-semibold hover:bg-blue-600"
-                  >
-                     GitHub
-                  </a>
-                </div>
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-2">{project.title}</h3>
-                <p className="text-gray-400 mb-4 text-sm">{project.description}</p>
-                <div className="flex flex-wrap gap-2">
-                  {project.tech.map((tech, index) => (
-                    <span
-                      key={index}
-                      className="text-xs bg-blue-500/10 text-blue-400 px-3 py-1 rounded-full border border-blue-500/30"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
+              className={`group ${theme.bgCardSolid} rounded-lg overflow-hidden ${theme.borderGray700} hover:border-cyan-300 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/50`} 
+            > 
+              <div className="relative overflow-hidden h-48"> 
+                <img 
+                  src={project.image} 
+                  alt={project.title} 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" 
+                /> 
+                <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"> 
+                  <a 
+                    href={project.link} 
+                    className={`px-6 py-2 ${theme.btnSolidBlue} text-white rounded-lg font-semibold ${theme.btnSolidBlueHover}`} 
+                  > 
+                     GitHub 
+                  </a> 
+                </div> 
+              </div> 
+              <div className="p-6"> 
+                <h3 className={`text-xl font-bold ${theme.textPrimary} mb-2`}>{project.title}</h3> 
+                <p className={`${theme.textSecondary} mb-4 text-sm`}>{project.description}</p> 
+                <div className="flex flex-wrap gap-2"> 
+                  {project.tech.map((tech, index) => ( 
+                    <span 
+                      key={index} 
+                      className={`text-xs ${theme.badgeBg} px-3 py-1 rounded-full`} 
+                    > 
+                      {tech} 
+                    </span> 
+                  ))} 
+                </div> 
+              </div> 
+            </div> 
+          ))} 
+        </div> 
+      </div> 
+    </section> 
+  ); 
+} 
 export default Projects;

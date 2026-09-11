@@ -7,6 +7,8 @@ import { GrLocationPin, GrLinkedin } from "react-icons/gr";
 import { FaGithub, FaInstagramSquare } from "react-icons/fa";
 import { FiSend, FiArrowUpRight } from "react-icons/fi";
 
+import theme from "./theme/Theme";
+
 const serviceId = import.meta.env.VITE_SERVICE_ID;
 const templateId = import.meta.env.VITE_TEMPLATE_ID;
 const publicKey = import.meta.env.VITE_PUBLIC_KEY;
@@ -110,24 +112,24 @@ function Contact() {
   ];
 
   return (
-    <section className="min-h-screen bg-gradient-to-br from-[#0f0f0f] via-[#111827] to-[#0f172a] px-5 sm:px-6 py-16 md:py-20 relative overflow-hidden">
+    <section id="contact" className={`${theme.bgPage} min-h-screen px-5 sm:px-6 py-16 md:py-20 relative overflow-hidden`}>
 
       {/* Background Glow */}
-      <div className="absolute w-72 h-72 bg-blue-500/10 rounded-full blur-3xl top-20 left-0" />
-      <div className="absolute w-72 h-72 bg-purple-500/10 rounded-full blur-3xl bottom-0 right-0" />
+      <div className={`absolute w-72 h-72 ${theme.glowBlueSoft} rounded-full blur-3xl top-20 left-0`} />
+      <div className={`absolute w-72 h-72 ${theme.glowPurpleSoft} rounded-full blur-3xl bottom-0 right-0`} />
 
       <div className="max-w-6xl mx-auto relative z-10">
 
         {/* Heading */}
         <div className="text-center mb-14 md:mb-16">
-          <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
+          <h1 className={`text-4xl sm:text-5xl font-bold ${theme.textPrimary} mb-4`}>
             Get in{" "}
-            <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+            <span className={theme.gradientTextBlueToPurple}>
               Touch
             </span>
           </h1>
 
-          <p className="text-base sm:text-lg text-gray-400">
+          <p className={`text-base sm:text-lg ${theme.textSecondary}`}>
             Let's work together on something amazing
           </p>
         </div>
@@ -136,9 +138,9 @@ function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
 
           {/* Contact Information */}
-          <div className="bg-[#1a1a1a]/80 p-6 sm:p-8 rounded-2xl border border-white/10">
+          <div className={`${theme.bgCard} p-6 sm:p-8 rounded-2xl ${theme.borderWhite10}`}>
 
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-8">
+            <h2 className={`text-2xl sm:text-3xl font-bold ${theme.textPrimary} mb-8`}>
               Contact Information
             </h2>
 
@@ -150,17 +152,17 @@ function Contact() {
                   className="flex items-center gap-4 group"
                 >
                   <div
-                    className={`w-12 h-12 flex-shrink-0 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-2xl ${info.color} group-hover:border-blue-500/30 transition-all duration-300`}
+                    className={`w-12 h-12 flex-shrink-0 rounded-xl ${theme.bgIconBox} ${theme.borderWhite10} flex items-center justify-center text-2xl ${info.color} ${theme.borderBlueHover} transition-all duration-300`}
                   >
                     {info.icon}
                   </div>
 
                   <div className="min-w-0">
-                    <h3 className="text-base sm:text-lg font-semibold text-white">
+                    <h3 className={`text-base sm:text-lg font-semibold ${theme.textPrimary}`}>
                       {info.label}
                     </h3>
 
-                    <p className="text-sm sm:text-base text-gray-400 break-words">
+                    <p className={`text-sm sm:text-base ${theme.textSecondary} break-words`}>
                       {info.value}
                     </p>
                   </div>
@@ -170,7 +172,7 @@ function Contact() {
             </div>
 
             {/* Social Links */}
-            <h3 className="text-xl font-bold text-white mb-5">
+            <h3 className={`text-xl font-bold ${theme.textPrimary} mb-5`}>
               Follow Me
             </h3>
 
@@ -182,7 +184,7 @@ function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={link.name}
-                  className={`group w-12 h-12 rounded-xl bg-[#0f0f0f] border border-white/10 flex items-center justify-center text-xl text-gray-400 hover:border-blue-500/40 hover:bg-blue-500/10 ${link.color} transition-all duration-300 hover:-translate-y-1`}
+                  className={`group w-12 h-12 rounded-xl ${theme.bgInputDark} ${theme.borderWhite10} flex items-center justify-center text-xl ${theme.textSecondary} ${theme.borderBlueHover40} hover:bg-blue-500/10 ${link.color} transition-all duration-300 hover:-translate-y-1`}
                 >
                   {link.icon}
                 </a>
@@ -191,10 +193,10 @@ function Contact() {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-[#1a1a1a]/80 p-6 sm:p-8 rounded-2xl border border-white/10">
+          <div className={`${theme.bgCard} p-6 sm:p-8 rounded-2xl ${theme.borderWhite10}`}>
 
             <div className="mb-7">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-2">
+              <h2 className={`text-2xl sm:text-3xl font-bold ${theme.textPrimary} mb-2`}>
                 Send a Message
               </h2>
 
@@ -207,7 +209,7 @@ function Contact() {
 
               {/* Name */}
               <div>
-                <label className="block text-white font-medium mb-2">
+                <label className={`block ${theme.textPrimary} font-medium mb-2`}>
                   Name
                 </label>
 
@@ -218,13 +220,13 @@ function Contact() {
                   onChange={handleChange}
                   required
                   placeholder="Your name"
-                  className="w-full px-4 py-3.5 bg-[#0f0f0f] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500 focus:ring-1 focus:ring-blue-500/30 focus:outline-none transition-all"
+                  className={`w-full px-4 py-3.5 ${theme.inputBase} rounded-xl transition-all`}
                 />
               </div>
 
               {/* Email */}
               <div>
-                <label className="block text-white font-medium mb-2">
+                <label className={`block ${theme.textPrimary} font-medium mb-2`}>
                   Email
                 </label>
 
@@ -235,13 +237,13 @@ function Contact() {
                   onChange={handleChange}
                   required
                   placeholder="your@email.com"
-                  className="w-full px-4 py-3.5 bg-[#0f0f0f] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500 focus:ring-1 focus:ring-blue-500/30 focus:outline-none transition-all"
+                  className={`w-full px-4 py-3.5 ${theme.inputBase} rounded-xl transition-all`}
                 />
               </div>
 
               {/* Message */}
               <div>
-                <label className="block text-white font-medium mb-2">
+                <label className={`block ${theme.textPrimary} font-medium mb-2`}>
                   Message
                 </label>
 
@@ -252,7 +254,7 @@ function Contact() {
                   rows={5}
                   required
                   placeholder="Your message here..."
-                  className="w-full px-4 py-3.5 bg-[#0f0f0f] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500 focus:ring-1 focus:ring-blue-500/30 focus:outline-none transition-all resize-none"
+                  className={`w-full px-4 py-3.5 ${theme.inputBase} rounded-xl transition-all resize-none`}
                 />
               </div>
 
@@ -260,7 +262,7 @@ function Contact() {
               <button
                 type="submit"
                 disabled={sending}
-                className="w-full flex items-center justify-center gap-2 px-6 py-3.5 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-xl font-semibold shadow-lg shadow-blue-500/10 hover:shadow-blue-500/25 hover:scale-[1.01] transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
+                className={`w-full flex items-center justify-center gap-2 px-6 py-3.5 ${theme.btnGradient} rounded-xl font-semibold ${theme.shadowBlue} ${theme.shadowBlueHover} hover:scale-[1.01] ${theme.transitionAll} disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100`}
               >
                 {sending ? (
                   "Sending..."
@@ -276,14 +278,14 @@ function Contact() {
 
             {/* Success Message */}
             {submitted && (
-              <div className="mt-5 p-4 bg-green-500/10 border border-green-500/30 rounded-xl text-green-400 text-center text-sm">
+              <div className={`mt-5 p-4 ${theme.successBg} rounded-xl text-center text-sm`}>
                 Message sent successfully! I'll get back to you soon.
               </div>
             )}
 
             {/* Error Message */}
             {error && (
-              <div className="mt-5 p-4 bg-red-500/10 border border-red-500/30 rounded-xl text-red-400 text-center text-sm">
+              <div className={`mt-5 p-4 ${theme.errorBg} rounded-xl text-center text-sm`}>
                 Something went wrong. Please try again.
               </div>
             )}
