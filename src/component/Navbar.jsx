@@ -57,8 +57,8 @@ function Navbar({ darkMode, setDarkMode }) {
 
             {/* Download */}
             <a
-              href="/Akhil_Resume.pdf"
-              download="Akhil-Resume.pdf"
+              href="/Akhil_cv.pdf"
+              download="Akhil-cv.pdf"
               className={`flex items-center gap-2 px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 border ${theme.borderWhite10} rounded-lg hover:text-blue-500 dark:hover:text-white ${theme.borderBlueHover} hover:bg-blue-500/10 transition-all`}
             >
               <FiDownload size={15} />

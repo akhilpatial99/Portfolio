@@ -79,7 +79,7 @@ function Contact() {
     {
       icon: <FaMobileScreen />,
       label: "Phone",
-      value: "+91 8503882867",
+      value: "+91 7833912867",
       color: "text-blue-400",
     },
     {
