@@ -1,3 +1,4 @@
+
 import theme from "./theme/Theme";
 
 function About() {
@@ -6,11 +7,11 @@ function About() {
       category: "Frontend",
       items: [
         "JavaScript",
-        "React",
+        "React.js",
         "React Router DOM",
         "Tailwind CSS",
         "HTML5",
-        "CSS",
+        "CSS3",
         "Axios",
         "Bootstrap",
         "Material UI",
@@ -24,6 +25,8 @@ function About() {
         "MongoDB",
         "Mongoose",
         "REST APIs",
+        "JWT Authentication",
+        "Cookie Parser",
       ],
     },
     {
@@ -43,6 +46,8 @@ function About() {
       items: [
         "Problem Solving",
         "Responsive Web Design",
+        "CRUD Operations",
+        "API Integration",
         "Teamwork",
       ],
     },
@@ -50,99 +55,108 @@ function About() {
 
   const experience = [
     {
-      role: "Frontend Developer Intern",
+      role: "Front-End Developer Intern",
       company: "ResoluteAI Software",
       duration: "January 2026 - Present",
-      description:
-        "Working as a Frontend Developer Intern, developing responsive and user-friendly web applications using modern frontend technologies. Focusing on UI/UX, performance optimization, reusable components, and real-world project development.",
+       description:
+  "Contributing to the development of full-stack web applications by building responsive user interfaces, implementing role-based access control, and managing user permissions. Developing backend functionality for data management, handling CRUD operations, integrating frontend and backend services, and improving application performance and workflow efficiency.",
     },
     {
       role: "Web Development Trainee",
       company: "Kreativan Technology",
       duration: "February 2025 - June 2025",
       description:
-        "Completed web development training with a focus on MERN stack technologies. Worked on real-world projects, developed responsive user interfaces, and gained hands-on experience with frontend and backend development.",
+        "Completed web development training with a focus on MERN stack technologies. Worked on real-world projects, developed responsive user interfaces, and gained practical experience in frontend development and web application development.",
     },
+  ];
+
+  const quickFacts = [
+    "Full-Stack Developer with MERN Stack experience",
+    "Hands-on experience in frontend and backend development",
+    "Experience with REST APIs, MongoDB, and CRUD operations",
+    "Built multiple academic and personal projects",
+    "Focused on clean and maintainable code",
   ];
 
   return (
     <section
       id="about"
-      className={`min-h-screen px-5 sm:px-6 py-16 md:py-20`}
+      className="min-h-screen px-4 sm:px-6 py-16 md:py-20"
     >
       <div className="max-w-6xl mx-auto">
 
         {/* Heading */}
-        <div className="text-center mb-14">
-          <h1 className={`text-4xl sm:text-5xl font-bold ${theme.textPrimary} mb-4`}>
+        <div className="text-center mb-12 sm:mb-14">
+          <h1
+            className={`text-3xl sm:text-4xl md:text-5xl font-bold ${theme.textPrimary} mb-4`}
+          >
             About <span className={theme.accentBlue}>Me</span>
           </h1>
 
-          <p className={`text-base sm:text-lg ${theme.textSecondary}`}>
-            Frontend Developer | MERN Stack | Continuous Learner
+          <p className={`text-sm sm:text-base md:text-lg ${theme.textSecondary}`}>
+            Full-Stack Developer | MERN Stack | Continuous Learner
           </p>
         </div>
 
         {/* About + Quick Facts */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-14 sm:mb-16">
 
           {/* Who I Am */}
           <div
-            className={`${theme.bgCard} p-6 sm:p-8 rounded-2xl ${theme.borderWhite10} ${theme.borderBlueHover} ${theme.transitionAll}`}
+            className={`${theme.bgCard} p-5 sm:p-6 md:p-8 rounded-2xl ${theme.borderWhite10} ${theme.borderBlueHover} ${theme.transitionAll}`}
           >
-            <h2 className={`text-2xl sm:text-3xl font-bold ${theme.textPrimary} mb-6`}>
+            <h2
+              className={`text-2xl sm:text-3xl font-bold ${theme.textPrimary} mb-5 sm:mb-6`}
+            >
               Who I Am
             </h2>
 
-            <div className={`space-y-4 ${theme.textSecondary} leading-7`}>
+            <div className={`space-y-4 ${theme.textSecondary} leading-7 text-sm sm:text-base`}>
               <p>
                 I'm a passionate{" "}
                 <span className={`${theme.accentBlueLight} font-semibold`}>
-                  Frontend Developer
+                  Full-Stack Developer 
                 </span>{" "}
-                who enjoys building responsive, user-friendly and modern web
-                applications using React.js, JavaScript, HTML, CSS and
-                Tailwind CSS.
+                with hands-on experience building responsive and user-friendly
+                web applications using React.js, JavaScript, Node.js,
+                Express.js, and MongoDB.
               </p>
 
               <p>
-                I also have working knowledge of the{" "}
+                Currently working as a{" "}
                 <span className={`${theme.textPrimary} font-medium`}>
-                  MERN Stack
-                </span>{" "}
-                and enjoy working on real-world projects to improve my
-                development skills.
+                  Full-Stack Developer Intern at ResoluteAI Software
+                </span>
+                , developing React.js interfaces, implementing RBAC,
+                building REST APIs, performing CRUD operations with MongoDB,
+                and integrating backend APIs with the frontend using Axios.
               </p>
 
               <p>
-                I'm continuously learning new technologies and focusing on
-                writing clean, reusable and maintainable code. My goal is to
-                grow as a full-stack developer and contribute to meaningful
-                digital products.
+                I enjoy solving problems, learning new technologies, and
+                writing clean, reusable, and maintainable code to build
+                efficient web applications.
               </p>
             </div>
           </div>
 
           {/* Quick Facts */}
           <div
-            className={`${theme.bgCard} p-6 sm:p-8 rounded-2xl ${theme.borderWhite10} ${theme.borderBlueHover} ${theme.transitionAll}`}
+            className={`${theme.bgCard} p-5 sm:p-6 md:p-8 rounded-2xl ${theme.borderWhite10} ${theme.borderBlueHover} ${theme.transitionAll}`}
           >
-            <h2 className={`text-2xl sm:text-3xl font-bold ${theme.textPrimary} mb-6`}>
+            <h2
+              className={`text-2xl sm:text-3xl font-bold ${theme.textPrimary} mb-5 sm:mb-6`}
+            >
               Quick Facts
             </h2>
 
-            <ul className="space-y-5">
-              {[
-                "Frontend Developer with MERN Stack knowledge",
-                "Built multiple academic and personal projects",
-                "Strong focus on responsive web design",
-                "Quick learner and team player",
-              ].map((fact, index) => (
+            <ul className="space-y-4 sm:space-y-5">
+              {quickFacts.map((fact, index) => (
                 <li
                   key={index}
-                  className={`flex items-start gap-3 ${theme.textSecondary}`}
+                  className={`flex items-start gap-3 ${theme.textSecondary} text-sm sm:text-base`}
                 >
-                  <span className="flex-shrink-0 mt-1 text-green-400 font-bold">
+                  <span className="flex-shrink-0 mt-0.5 text-green-400 font-bold">
                     ✓
                   </span>
 
@@ -154,20 +168,24 @@ function About() {
         </div>
 
         {/* Skills */}
-        <div className="mb-16">
-          <div className="text-center mb-8">
-            <h2 className={`text-3xl sm:text-4xl font-bold ${theme.textPrimary}`}>
+        <div className="mb-14 sm:mb-16">
+          <div className="text-center mb-7 sm:mb-8">
+            <h2
+              className={`text-3xl sm:text-4xl font-bold ${theme.textPrimary}`}
+            >
               Skills
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             {skills.map((skill) => (
               <div
                 key={skill.category}
-                className={`group ${theme.bgCard} p-6 rounded-2xl ${theme.borderWhite10} ${theme.borderBlueHover40} hover:-translate-y-1 ${theme.transitionAll}`}
+                className={`group ${theme.bgCard} p-5 sm:p-6 rounded-2xl ${theme.borderWhite10} ${theme.borderBlueHover40} hover:-translate-y-1 ${theme.transitionAll}`}
               >
-                <h3 className={`text-lg font-bold ${theme.accentBlueLight} mb-5`}>
+                <h3
+                  className={`text-lg font-bold ${theme.accentBlueLight} mb-5`}
+                >
                   {skill.category}
                 </h3>
 
@@ -175,10 +193,12 @@ function About() {
                   {skill.items.map((item) => (
                     <li
                       key={item}
-                      className={`flex items-center gap-2 text-sm ${theme.textSecondary} group-hover:text-gray-900 dark:group-hover:text-gray-300 transition-colors`}
+                      className={`flex items-start gap-2 text-sm ${theme.textSecondary} group-hover:text-gray-900 dark:group-hover:text-gray-300 transition-colors`}
                     >
-                      <span className={theme.accentBlue}>•</span>
-                      {item}
+                      <span className={`${theme.accentBlue} flex-shrink-0`}>
+                        •
+                      </span>
+                      <span>{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -189,21 +209,25 @@ function About() {
 
         {/* Experience */}
         <div>
-          <div className="text-center mb-8">
-            <h2 className={`text-3xl sm:text-4xl font-bold ${theme.textPrimary}`}>
+          <div className="text-center mb-7 sm:mb-8">
+            <h2
+              className={`text-3xl sm:text-4xl font-bold ${theme.textPrimary}`}
+            >
               Experience
             </h2>
           </div>
 
-          <div className="relative space-y-6">
+          <div className="relative space-y-5 sm:space-y-6">
             {experience.map((exp, index) => (
               <div
                 key={index}
-                className={`relative ${theme.bgCard} p-6 sm:p-7 rounded-2xl ${theme.borderWhite10} border-l-4 ${theme.borderBlueLeft} ${theme.borderBlueHover40} ${theme.transitionAll}`}
+                className={`relative ${theme.bgCard} p-5 sm:p-6 md:p-7 rounded-2xl ${theme.borderWhite10} border-l-4 ${theme.borderBlueLeft} ${theme.borderBlueHover40} ${theme.transitionAll}`}
               >
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
-                  <div>
-                    <h3 className={`text-xl font-bold ${theme.textPrimary}`}>
+                  <div className="min-w-0">
+                    <h3
+                      className={`text-lg sm:text-xl font-bold ${theme.textPrimary}`}
+                    >
                       {exp.role}
                     </h3>
 
@@ -212,12 +236,12 @@ function About() {
                     </p>
                   </div>
 
-                  <span className={`text-sm ${theme.textMuted}`}>
+                  <span className={`text-xs sm:text-sm ${theme.textMuted} flex-shrink-0`}>
                     {exp.duration}
                   </span>
                 </div>
 
-                <p className={`${theme.textSecondary} leading-7`}>
+                <p className={`${theme.textSecondary} text-sm sm:text-base leading-7`}>
                   {exp.description}
                 </p>
               </div>

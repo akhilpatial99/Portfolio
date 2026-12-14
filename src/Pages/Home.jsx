@@ -63,26 +63,32 @@ function Home() {
           <div
             className={`max-w-xl mx-auto md:mx-0 space-y-5 mb-8 text-base sm:text-lg leading-7 ${theme.textSecondary}`}
           >
-            <p>
-              I'm a{" "}
-              <span
-                className={`font-semibold ${theme.accentBlueLight}`}
-              >
-                Frontend Developer
-              </span>{" "}
-              passionate about building responsive, user-friendly and modern
-              web applications using React.js, JavaScript, Tailwind CSS and
-              modern UI frameworks.
-            </p>
 
             <p>
-              I also have working knowledge of the{" "}
-              <span className={`font-medium ${theme.textPrimary}`}>
-                MERN Stack
+              I'm a{" "}
+              <span className={`font-semibold ${theme.accentBlueLight}`}>
+                Full-Stack Developer
               </span>{" "}
-              and enjoy turning ideas into real-world digital products with
-              clean and maintainable code.
+              with hands-on experience building responsive and scalable web
+              applications using React.js, Node.js, Express.js, and MongoDB.
             </p>
+
+            
+<p>
+  Currently working as a{" "}
+  <span className={`font-medium ${theme.textPrimary}`}>
+    Front-End Developer Intern at ResoluteAI Software
+  </span>
+  , working on React.js-based user interfaces, RBAC implementation,
+  and role-based permission management. Also developing REST APIs
+  using Node.js and Express.js, performing CRUD operations with
+  MongoDB, managing backend data, and integrating APIs with the
+  frontend using Axios.
+</p>
+
+
+
+
           </div>
 
           {/* Buttons */}
